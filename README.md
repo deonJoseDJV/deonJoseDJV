@@ -2,10 +2,12 @@
 
 <h2>GitHub Stats & Activity</h2>
 
-<h3>Overall Contributions</h3>
+<h2 align="center">Contribution Activity</h2>
 
-<img
-  src="https://ghchart.rshah.org/39d353/deonJoseDJV"
-  alt="GitHub Contribution Graph"
-  width="100%"
-/>
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/deonJoseDJV/deonJoseDJV/output/github-contribution-grid-snake-dark.svg"
+    alt="Contribution Snake"
+    width="100%"
+  />
+</p>
