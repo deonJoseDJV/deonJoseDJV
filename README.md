@@ -11,3 +11,9 @@
     width="100%"
   />
 </p>
+
+<h2 align="center">GitHub Metrics</h2>
+
+<p align="center">
+  <img src="./github-metrics.svg" width="100%" />
+</p>
