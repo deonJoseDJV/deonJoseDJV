@@ -17,3 +17,8 @@
 <p align="center">
   <img src="./github-metrics.svg" width="100%" />
 </p>
+
+## Coding Activity
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
