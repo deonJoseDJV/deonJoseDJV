@@ -18,7 +18,18 @@
   <img src="./github-metrics.svg" width="100%" />
 </p>
 
-## Coding Activity
+<h2 align="center">⌨️ Coding Activity</h2>
+
+<p align="center">
+  <i>
+    A snapshot of my development activity,
+    tracked automatically with WakaTime.
+  </i>
+</p>
+
+<p align="center">
+  <sub>Last 7 Days · Automatically Updated</sub>
+</p>
 
 <!--START_SECTION:waka-->
 
