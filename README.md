@@ -1,6 +1,6 @@
 <img width="1609" height="977" alt="Terminal-Style Developer Resume Portrait" src="https://github.com/user-attachments/assets/0ff53185-1ba2-4484-8bff-59ce2e1340d0" />
 
-
+<br/>
 
 <h2 align="center">Contribution Activity</h2>
 
@@ -12,6 +12,7 @@
   />
 </p>
 
+<br/>
 <h2 align="center">GitHub Metrics</h2>
 
 <p align="center">
