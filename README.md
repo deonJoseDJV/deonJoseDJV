@@ -104,12 +104,12 @@ HTML              0 secs                ░░░░░░░░░░░░░�
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=deonJoseDJV&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"
+    src="https://github-stats-extended.vercel.app/api?username=deonJoseDJV&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"
     height="180"
     alt="GitHub Stats"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=deonJoseDJV&layout=compact&theme=github_dark&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=deonJoseDJV&layout=compact&theme=github_dark&hide_border=true"
     height="180"
     alt="Top Languages"
   />
