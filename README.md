@@ -84,7 +84,6 @@ HTML              0 secs                ░░░░░░░░░░░░░�
 
 
 
-
 <h2 align="center">🔭 Currently Exploring</h2>
 
 <p align="center">
@@ -92,9 +91,13 @@ HTML              0 secs                ░░░░░░░░░░░░░�
   LLM Engineering · Cloud-Native Development · System Design
 </p>
 
+<br/>
+
 <h2 align="center">💡 Areas of Interest</h2>
 
 <p align="center">
   Artificial Intelligence · Agentic Systems · Frontier Technologies ·
   Full-Stack Engineering · Distributed Systems
 </p>
+
+<br/>
