@@ -50,7 +50,7 @@ HTML              0 secs                ░░░░░░░░░░░░░�
 
 <!--END_SECTION:waka-->
 
-
+<br/>
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
