@@ -49,3 +49,35 @@ HTML              0 secs                ░░░░░░░░░░░░░�
 ```
 
 <!--END_SECTION:waka-->
+
+
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<p align="center">
+  Technologies I work with and explore
+</p>
+
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,typescript,dart" />
+</p>
+
+<h3 align="center">Frontend & Mobile</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind,html,css" />
+</p>
+
+<h3 align="center">Backend & Databases</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,supabase" />
+</p>
+
+<h3 align="center">AI & Machine Learning</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+</p>
+
+<h3 align="center">Tools & Platforms</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,vercel" />
+</p>
