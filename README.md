@@ -81,3 +81,18 @@ HTML              0 secs                ░░░░░░░░░░░░░�
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,vercel" />
 </p>
+
+
+<h2 align="center">🔭 Currently Exploring</h2>
+
+<p align="center">
+  Agentic AI & Multi-Agent Systems · Model Context Protocol ·
+  LLM Engineering · Cloud-Native Development · System Design
+</p>
+
+<h2 align="center">💡 Areas of Interest</h2>
+
+<p align="center">
+  Artificial Intelligence · Agentic Systems · Frontier Technologies ·
+  Full-Stack Engineering · Distributed Systems
+</p>
