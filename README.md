@@ -83,6 +83,7 @@ HTML              0 secs                ░░░░░░░░░░░░░�
 </p>
 
 
+<br/>
 
 <h2 align="center">🔭 Currently Exploring</h2>
 
@@ -91,8 +92,6 @@ HTML              0 secs                ░░░░░░░░░░░░░�
   LLM Engineering · Cloud-Native Development · System Design
 </p>
 
-<br/>
-
 <h2 align="center">💡 Areas of Interest</h2>
 
 <p align="center">
@@ -100,4 +99,3 @@ HTML              0 secs                ░░░░░░░░░░░░░�
   Full-Stack Engineering · Distributed Systems
 </p>
 
-<br/>
