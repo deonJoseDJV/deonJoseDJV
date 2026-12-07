@@ -16,7 +16,11 @@
 <h2 align="center">GitHub Metrics</h2>
 
 <p align="center">
-  <img src="./github-metrics.svg" width="100%" />
+  <img
+    src="./github-metrics.svg"
+    width="75%"
+    alt="GitHub Metrics"
+  />
 </p>
 
 <h2 align="center">⌨️ Coding Activity</h2>
