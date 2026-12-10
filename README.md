@@ -39,13 +39,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 December 2026 - To: 08 December 2026
+From: 02 December 2026 - To: 09 December 2026
 
-Total Time: 6 hrs 9 mins
+Total Time: 3 hrs 50 mins
 
-Dart              5 hrs 57 mins         ██████████████████████▓░░   90.33 %
-Other             26 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.62 %
-YAML              12 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.05 %
+Dart              3 hrs 38 mins         █████████████████████▒░░░   85.12 %
+Other             26 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.18 %
+YAML              12 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.70 %
 TypeScript        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 SQL               0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 Markdown          0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
